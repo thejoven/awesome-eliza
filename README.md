@@ -240,6 +240,7 @@ A curated list of awesome things related to the [eliza framework](https://github
 - [ETHStorage](https://github.com/elizaos-plugins/plugin-ethstorage) - Interaction with EthStorage decentralized storage network
 - [Gelato](https://github.com/elizaos-plugins/plugin-gelato) - Smart contract interactions via Gelato Relay on EVM chains
 - [Hyperbolic](https://github.com/elizaos-plugins/plugin-hyperbolic) - GPU instance management on the Hyperbolic platform
+- [Ingravity Security](https://github.com/DMS1979/ingravity-security) - Autonomous 5-EVM $0.01 Fast-Ping, $0.04/$0.12 direct `0x` live RPC honeypot scanner, $0.10 pre-flight EVM transaction firewall & Safe-Harbor rescue plugin ([npm `v1.3.0`](https://www.npmjs.com/package/ingravity-security) · [Live Gateway v3.13.0](https://red-shape-1b3b.daviddelmoral79.workers.dev/)) for ElizaOS agents on Base Mainnet via x402 v2 USDC
 - [IQ6900](https://github.com/elizaos-plugins/plugin-iq6900) - Blockchain inscription functionality through IQ6900's Code-In standard
 - [Irys](https://github.com/elizaos-plugins/plugin-irys) - Decentralized data storage and retrieval using Irys datachain
 - [Lit](https://github.com/elizaos-plugins/plugin-lit) - Integration with Lit Protocol for decentralized access control
