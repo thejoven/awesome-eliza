@@ -105,6 +105,7 @@ A curated list of awesome things related to the [eliza framework](https://github
 - [Cosmos](https://github.com/elizaos-plugins/plugin-cosmos) - Token management and transfers using Cosmos-compatible blockchains
 - [Cronos](https://github.com/elizaos-plugins/plugin-cronos) - EVM plugin functionality for Cronos blockchain with native CRO token support
 - [CronosZKEVM](https://github.com/elizaos-plugins/plugin-cronoszkevm) - Token transfers and interactions on the Cronos zkEVM network
+- [Dioptra](https://github.com/dioptraxrpl/dioptra-agent-kit/tree/main/packages/plugin-elizaos) - Checks XRPL tokens before trades or trust lines (allow/warn/block with reasons); free daily sample, pay-per-call in RLUSD over x402
 - [EVM](https://github.com/elizaos-plugins/plugin-evm) - Comprehensive functionality for interacting with EVM-compatible chains
 - [Flow](https://github.com/fixes-world/plugin-flow) - Flow blockchain interactions for token transfers and smart contracts
 - [Flow Advanced](https://github.com/fixes-world/plugin-flow-advanced) - Advanced plugin for Flow Blockchain operations
